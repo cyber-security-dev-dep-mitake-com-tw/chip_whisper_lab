@@ -58,7 +58,7 @@
     "esbuild": "^0.25.0",
     "satori": "^0.33.5",
     "minimatch": "^11.0.8",
-    "cross-spawn": "^7.1.0",
+    "cross-spawn": "^7.1.1",
     "ws": "^8.23.0",
     "terser": "^5.51.3"
   }
